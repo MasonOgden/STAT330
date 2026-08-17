@@ -1,0 +1,9 @@
+
+  Obs  annualsalary  monthlyrent  annualrent  rentprop
+-----  ------------  -----------  ----------  --------
+    1         60000         1600       19200      0.32
+
+  Obs  annual_salary  monthly_rent  annual_rent  monthly_utilities  annual_utilities  rent_util_prop
+-----  -------------  ------------  -----------  -----------------  ----------------  --------------
+    1           4000           850        10200                100              1200            2.85
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T18:04:16.816071Z",
+  "_captured_run_id": "r_f243fcaf23b3427794bda279e20f324a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote secondprogram (1 rows, 2 columns).",
+    "NOTE: Wrote my_salary_data (1 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

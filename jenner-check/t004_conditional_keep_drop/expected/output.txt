@@ -1,0 +1,9 @@
+
+  Obs  annualsalary  rentprop  reasonable  paylevel
+-----  ------------  --------  ----------  --------
+    1         60000      0.32  NO          med
+
+  Obs  annual_salary  rent_util_prop  rent_reasonable  util_reasonable
+-----  -------------  --------------  ---------------  ---------------
+    1           4000            2.85  NO               NO
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T18:04:16.816484Z",
+  "_captured_run_id": "r_8abf24b1f39c4f6d9bfcf28330e24f75",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote moremath (1 rows, 4 columns).",
+    "NOTE: Wrote moremath2 (1 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

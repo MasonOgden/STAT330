@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_intro_functions",
+  "source_file": "HW1/5-IntroToFunctions.sas",
+  "source_blob_sha": "681567f4750bef0c6bf320e738514ed249846085",
+  "source_commit": "a98ee8b0320cdc9820e59c3609980d5b7b2bfea9",
+  "notes": "SUM() and date-function demo (bills, datefun2 data steps: MDY/DATDIF/YRDIF/WEEKDAY). Dropped the intervening 'datefun' step and pinned datefun2's reference date to 01JAN2024 instead of today() so the bundle is reproducible; the SUM() and date-function logic is otherwise unmodified."
+}

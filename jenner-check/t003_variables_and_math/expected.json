@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T18:04:16.816284Z",
+  "_captured_run_id": "r_15ffc85e51cc468c8f97d6c2543cc503",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote math (1 rows, 4 columns).",
+    "NOTE: Wrote math2 (1 rows, 6 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

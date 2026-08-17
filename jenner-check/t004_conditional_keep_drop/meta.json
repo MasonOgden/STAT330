@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_conditional_keep_drop",
+  "source_file": "HW1/4-IntroToConditionalANDKeepDrop.sas",
+  "source_blob_sha": "006c4dc99675f5534f0a7bff81647b46b8884316",
+  "source_commit": "a98ee8b0320cdc9820e59c3609980d5b7b2bfea9",
+  "notes": "IF/THEN/ELSE + DROP/KEEP demo (moremath, moremath2 data steps); runs unmodified, only instructional block-comments stripped."
+}
