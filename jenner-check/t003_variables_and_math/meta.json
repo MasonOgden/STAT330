@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_variables_and_math",
+  "source_file": "HW1/3-VariablesANDMath.sas",
+  "source_blob_sha": "b8f89dd8a1f214e5ca95631452b2e34e3b1edb87",
+  "source_commit": "a98ee8b0320cdc9820e59c3609980d5b7b2bfea9",
+  "notes": "Arithmetic-as-calculator demo (math, math2 data steps computing rent proportions); runs unmodified, only instructional block-comments stripped."
+}

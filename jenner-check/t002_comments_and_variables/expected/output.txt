@@ -1,0 +1,9 @@
+
+  Obs  annualsalary  annualdollars
+-----  ------------  -------------
+    1         60000  $60,000
+
+  Obs  annual_salary  annual_dollars  num_years           job_title
+-----  -------------  --------------  ---------  ------------------
+    1            500  $500                    0  research assistant
+

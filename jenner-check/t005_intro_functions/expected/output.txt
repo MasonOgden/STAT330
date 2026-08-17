@@ -1,0 +1,10 @@
+                                                        Output 1
+
+  Obs  rent  util  food  totalbills  sumbills
+    1  1600   150   550        2300      2300
+
+                                                        Output 3
+
+  Obs  my_birthday  days_alive    years_alive  week_day
+    1        14181        9195  25.1753424658         5
+

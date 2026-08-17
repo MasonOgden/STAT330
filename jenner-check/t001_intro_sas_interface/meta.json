@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_intro_sas_interface",
+  "source_file": "HW1/1-IntroToSASInterface.sas",
+  "source_blob_sha": "9204dc4d9503c484c133159e5cd9810117d3ea85",
+  "source_commit": "a98ee8b0320cdc9820e59c3609980d5b7b2bfea9",
+  "notes": "First HW1 script; two DATA/PROC PRINT pairs (firstprogram, my_data) that run unmodified, only instructional block-comments stripped."
+}

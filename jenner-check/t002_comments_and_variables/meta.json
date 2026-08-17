@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_comments_and_variables",
+  "source_file": "HW1/2-CommentsANDVariables.sas",
+  "source_blob_sha": "6c7115a63877968ed3bc7c45f8e5528bf83272f3",
+  "source_commit": "a98ee8b0320cdc9820e59c3609980d5b7b2bfea9",
+  "notes": "Numeric vs character variable demo (secondprogram, my_salary_data); runs unmodified, only instructional block-comments stripped."
+}

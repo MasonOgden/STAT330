@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T18:04:16.816692Z",
+  "_captured_run_id": "r_7c56e10c41a44eca937ee3ea4b4e05ed",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote bills (1 rows, 5 columns).",
+    "NOTE: Wrote datefun2 (1 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
